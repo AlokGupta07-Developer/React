@@ -13,6 +13,11 @@ const App = () => {
         age={25}
         img="https://thumbs.dreamstime.com/b/portrait-young-handsome-man-white-shirt-outdoor-portrait-young-handsome-man-white-shirt-outdoor-nice-appearance-131934608.jpg"
       />
+      <Card 
+      user="Asif"
+      age={22}
+      img="https://cdn.pixabay.com/photo/2023/02/17/16/25/man-7796384_960_720.jpg" 
+      />
     </div>
   );
 };
