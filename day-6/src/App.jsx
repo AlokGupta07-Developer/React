@@ -2,23 +2,58 @@ import Section1 from "./components/section1/Section1.jsx";
 import Section2 from "./components/section2/Section2.jsx";
 
 const App = () => {
-  const users = [
-    {
-      img: "https://plus.unsplash.com/premium_photo-1661593195372-874ca9d29713?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      intro: "",
-      tag: "Setisfied",
-    },
-    {
-      img: "https://plus.unsplash.com/premium_photo-1661722273422-8d1723e8f905?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      intro: "",
-      tag: "Underserved",
-    },
-    {
-      img: "https://images.unsplash.com/photo-1624835567150-0c530a20d8cc?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      intro: "",
-      tag: "Underbanked",
-    },
-  ];
+ const users = [
+  {
+    img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=687",
+    intro: "",
+    tag: "Satisfied",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=687",
+    intro: "",
+    tag: "Underserved",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=687",
+    intro: "",
+    tag: "Underbanked",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=687",
+    intro: "",
+    tag: "Premium",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1504593811423-6dd665756598?w=687",
+    intro: "",
+    tag: "Verified",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=687",
+    intro: "",
+    tag: "New User",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=687",
+    intro: "",
+    tag: "Active",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=687",
+    intro: "",
+    tag: "Loyal",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=687",
+    intro: "",
+    tag: "Regular",
+  },
+  {
+    img: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=687",
+    intro: "",
+    tag: "Trusted",
+  },
+];
   return (
     <div>
       <Section1 users={users} />

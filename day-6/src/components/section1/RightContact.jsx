@@ -1,5 +1,6 @@
 import "remixicon/fonts/remixicon.css";
 import RightCard from "./RightCard";
+
 const RightContact = (props) => {
   console.log(props.users);
   return (

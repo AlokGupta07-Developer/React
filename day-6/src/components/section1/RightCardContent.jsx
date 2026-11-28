@@ -8,8 +8,8 @@ const RightCardContent = (props) => {
         <div>
             <p className='text-shadow-2xs text-lg leading-relaxed text-white mb-14'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus modi excepturi, commodi repellendus ullam veniam.</p>
             <div className='flex justify-between'>
-                <button className='text-white font-medium px-8 py-2 rounded-full bg-blue-600'>{props.tag}</button>
-                <button className='text-white font-medium px-3 py-2 rounded-full bg-blue-600'><i className="ri-arrow-right-line"></i></button>
+                <button className='text-white font-medium px-8 py-2 rounded-full bg-blue-600 cursor-pointer'>{props.tag}</button>
+                <button className='text-white font-medium px-3 py-2 rounded-full bg-blue-600'><i className="ri-arrow-right-line cursor-pointer"></i></button>
             </div>
         </div>
       </div>
