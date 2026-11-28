@@ -1,149 +1,97 @@
-# Day-1: Learning React
+# React Day 1 – Introduction to React & Vite
 
-This is my **Day-1 of learning React**. In this project, I created a React application using **Vite** and learned the basic React project structure, JSX, components, and how to run a React development server.
+## 1. What is React?
 
-## 🛠️ Technologies Used
+React is a JavaScript library used to build user interfaces using reusable components.
 
-- React
-- JavaScript
-- JSX
-- Vite
-- ESLint
+## 2. What is Vite?
 
-## 📁 Project Structure
+Vite is a frontend build tool used to create and run React projects quickly.
 
+## 3. Create React Project Using Vite
+
+### Step 1: Create Project
+```bash
+npm create vite@latest
+```
+
+### Step 2: Enter Project Name
+```bash
+my-react-app
+```
+
+### Step 3: Select Framework
 ```text
-src/
-├── App.jsx
-└── main.jsx
-
-index.html
-package.json
-eslint.config.js
-vite.config.js
+React
 ```
 
-## 1. Vite React Setup
-
-I created a React project using **Vite** and selected:
-
-- React
-- JavaScript
-
-Vite provides a fast development environment for React applications.
-
-## 2. ESLint
-
-**ESLint** is used to find common errors and maintain clean JavaScript and React code.
-
-## 3. `index.html`
-
-`index.html` contains the basic HTML boilerplate.
-
-The important part is:
-
-```html
-<div id="root"></div>
-```
-
-This is the place where React renders our application.
-
-## 4. `App.jsx`
-
-`App.jsx` is a React component where we write **JSX**.
-
-JSX allows us to write HTML-like code inside JavaScript.
-
-```jsx
-function App() {
-  return <h1>Hello React</h1>
-}
-
-export default App
-```
-
-## 5. JSX
-
-**JSX = JavaScript XML**
-
-It allows us to write HTML-like syntax inside JavaScript.
-
-```jsx
-<h1>Hello React</h1>
-```
-
-## 6. `rafce` Snippet
-
-`rafce` is a VS Code snippet used to quickly create a React functional component.
-
-Example:
-
-```jsx
-const App = () => {
-  return (
-    <div>App</div>
-  )
-}
-
-export default App
-```
-
-## 7. `main.jsx`
-
-`main.jsx` is the **entry point** of the React application.
-
-It imports `App.jsx` and renders `<App />` inside the `root` element.
-
-```jsx
-import App from './App.jsx'
-
-createRoot(document.getElementById('root')).render(
-  <App />
-)
-```
-
-The basic flow is:
-
+### Step 4: Select Variant
 ```text
-index.html
-    ↓
-main.jsx
-    ↓
-<App />
-    ↓
-App.jsx
-    ↓
-Browser UI
+JavaScript
 ```
 
-## 8. Removing `App.css`
+### Step 5: Go to Project Folder
+```bash
+cd my-react-app
+```
 
-The Vite template provides a default `App.css` file.
+### Step 6: Install Dependencies
+```bash
+npm install
+```
 
-I deleted `App.css` because I did not need the default styling for my Day-1 React practice.
-
-## ▶️ Run the Project
-
-Start the development server using:
-
+### Step 7: Run Development Server
 ```bash
 npm run dev
 ```
 
-Vite starts the local server, usually at:
+## 4. Important Vite Commands
+
+- `npm create vite@latest` – Creates a new Vite project.
+- `npm install` – Installs project dependencies.
+- `npm run dev` – Starts development server.
+- `npm run build` – Creates production build.
+- `npm run preview` – Previews production build.
+- `npm install package-name` – Installs a package.
+
+## 5. React Project Structure
 
 ```text
-http://localhost:5173
+my-react-app/
+│
+├── node_modules/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── vite.config.js
 ```
 
-## 📚 What I Learned
+## 6. What is RAFCE?
 
-- React project setup with Vite
-- Basic React folder structure
-- JSX
-- `App.jsx`
-- `main.jsx`
-- `index.html` and the root element
-- `rafce` component snippet
-- ESLint
-- Running React with `npm run dev`
+RAFCE stands for React Arrow Function Component with Export.
+
+It is a VS Code snippet provided by the ES7+ React/Redux/React-Native snippets extension.
+
+### Shortcut
+```text
+rafce
+```
+
+It generates a React arrow function component with a default export.
+
+## 7. Key Learnings
+
+- Introduction to React.
+- Understanding Vite.
+- Creating a React project.
+- Installing dependencies.
+- Running a React application.
+- Understanding React project structure.
+- Using the `rafce` shortcut to create components.
