@@ -13,6 +13,8 @@
 // };
 //In above this is only change in the console not change in screen because i write directly.. If i use React then use react as a middleware so i use useState hook used to change the state
 
+//By using React useState
+
 // import { useState } from "react";
 // const App = () => {
 //   const [num, setNum] = useState(10);
@@ -37,6 +39,8 @@
 //   );
 // };
 //In above i use useState hook this is used to change the state num: Read only value = current value, setNum: Write only value when we call fnc then change state...
+
+//Practice: make inc, dec value
 
 // import { useState } from "react";
 // const App = () => {
@@ -66,6 +70,8 @@
 // }
 //In above i make a practice Project: Increment Decrement counter based on useState hook...
 
+//cheking behaviour
+
 // import { useState } from "react";
 // const App = () => {
 //   const [num, setNum] = useState(10);
@@ -81,6 +87,8 @@
 //   );
 // };
 //In above React useState identify  this is same value so not update or re-render...
+
+//sync and async diff
 
 // import { useState } from "react";
 // const App = () => {
@@ -99,6 +107,8 @@
 //   );
 // };
 //In above Synchroneous process execute line by line so console.log(num) works 1-step before instead of Asynchroneous setNum(num+10) just update the state..
+
+//changing objects
 
 // import { useState } from "react";
 // const App = () => {
