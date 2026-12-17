@@ -5,6 +5,7 @@ const App = () => {
   const [description, setDescription] = useState("");
   const [task, setTask] = useState([]);
 
+  
   const submitHandler = (e) => {
     e.preventDefault(); //Prevent default behaviour of form
 
